@@ -1,5 +1,5 @@
-const C='rajab-v2';
-const FILES=['./','index.html','manifest.json','icon-192.png','icon-512.png','icon-maskable.png','fonts/fonts.css',
+const C='rajab-v3';
+const FILES=['./','index.html','manifest.json','icon-192.png','icon-512.png','icon-maskable.png','extra.js','fonts/fonts.css',
 'fonts/amiri-arabic-400-normal.woff2','fonts/amiri-arabic-700-normal.woff2','fonts/amiri-latin-400-normal.woff2','fonts/amiri-latin-700-normal.woff2',
 'fonts/tajawal-arabic-400-normal.woff2','fonts/tajawal-arabic-500-normal.woff2','fonts/tajawal-arabic-700-normal.woff2',
 'fonts/tajawal-latin-400-normal.woff2','fonts/tajawal-latin-500-normal.woff2','fonts/tajawal-latin-700-normal.woff2'];
